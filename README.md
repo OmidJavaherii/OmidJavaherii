@@ -7,7 +7,7 @@
 </h1>
 
 <p align="center">
-<a href="https://omidjavaheri.netlify.app/">
+<a href="https://omidjavaheri.ir/">
   <img height="50" src="https://user-images.githubusercontent.com/46517096/166972883-f5f1d88c-0246-4374-88ac-ded0f2cf0699.png"/>
 </a>
 <a href="https://www.linkedin.com/in/omidjavaheri/">
@@ -36,30 +36,29 @@
 ```yaml
 name: Omid Javaheri
 located_in: Tehran, Iran
-current_job: Frontend Developer
+current_job: Frontend Engineer
 email: omidjavaheri.eng@gmail.com
 education:
   [
-    "Bachelor's in Software Engineering",
-    "Assosiate's in Electronics and Electrical",
+    "M.Sc. in Information Technology Management",
+    "Bachelor in Software Engineering",
+    "Assosiate in Electronics and Electrical",
   ]
-company: Tara Chain
+company: Mohaymen
 
 fields_of_interests:
   [
+    "LeaderShip",
+    "AI",
     "Web Development",
     "Backend",
     "DevOps",
-    "LeaderShip"
   ]
 technical_background:
   [
-    "Frontend Developer"
-    "Expert - Internet Of Things",
+    "Frontend Engineer"
+    "Solve Problems",
   ]
-  
-currently_learning: ["Test, StoryBook and DB"]
-Goals: ["Create 10+ Projects and Improve perfomance most."]
 ```
 
  # 💻 Tech Stack:
